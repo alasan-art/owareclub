@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://owareclub.com/sitemap.xml
